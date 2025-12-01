@@ -1,0 +1,4 @@
+{
+  "name": "SEMS - Secure Employee Management",
+  "description": "A high-fidelity simulation of a Secure Employee Management System implementing MAC, DAC, RBAC, RuBAC, and ABAC security models entirely in the browser."
+}
